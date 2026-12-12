@@ -1,0 +1,26 @@
+MOD LIRIK LAGU - Minecraft Java 1.21.11 (Fabric)
+
+A. UBAH JADI FILE .jar (cukup sekali)
+  1. Install JDK 21 (contoh: Temurin 21 dari adoptium.net).
+  2. Ekstrak zip ini, buka terminal/CMD di folder lirik-lagu-mod.
+  3. Windows: gradlew.bat build
+     Mac/Linux: ./gradlew build
+     Butuh internet, pertama kali bisa lama.
+  4. Hasilnya: build/libs/lirik-lagu-1.0.0.jar  (jangan pakai yang -sources)
+
+B. PASANG
+  1. Install Fabric Loader untuk 1.21.11 (fabricmc.net).
+  2. Masukkan Fabric API 1.21.11 dan lirik-lagu-1.0.0.jar ke folder .minecraft/mods
+
+C. TAMBAH LAGU
+  Folder: .minecraft/config/liriklagu  (dibuat otomatis saat game pertama dibuka)
+  Lagu  : NamaLagu.mp3 atau NamaLagu.wav
+  Lirik : NamaLagu.lrc  (nama harus sama persis; lihat contoh.lrc)
+
+D. PERINTAH DI CHAT
+  /lirik list
+  /lirik play NamaLagu.mp3
+  /lirik pause          (tekan lagi untuk lanjut)
+  /lirik stop
+  /lirik volume 50
+  /lirik geser 500      (lirik lebih cepat 500 ms; minus = lebih lambat)
