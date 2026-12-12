@@ -8,6 +8,8 @@ jobs:
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: '21' }
       - uses: gradle/actions/setup-gradle@v4
+      - run: unzip -o lirik-lagu-mod.zip
       - run: chmod +x gradlew && ./gradlew build
+        working-directory: lirik-lagu-mod
       - uses: actions/upload-artifact@v4
-        with: { name: lirik-lagu-jar, path: build/libs/*.jar }
+        with: { name: lirik-lagu-jar, path: lirik-lagu-mod/build/libs/*.jar }
